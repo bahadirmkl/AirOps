@@ -1,5 +1,9 @@
 # AeroOps · İGA İstanbul Havalimanı (3D aprön panosu prototipi)
 
+| 3B Apron Genel Görünüm | Stand Detayı, A-CDM & Turnaround |
+|---|---|
+| ![AirOps 3B apron](docs/screenshots/airops_overview.png) | ![AirOps stand detayı](docs/screenshots/airops_stand.png) |
+
 Viktor Oddy'nin "AeroOps" konseptinden esinlenen bir havalimanı apron operasyon panosu
 prototipi. Amaç gerçek bir AODB ürünü değil; "uçuş, stand ve turnaround verisi 3D sahnede nasıl
 okunur" sorusunun çalışan bir cevabı. Uçuş/stand/turnaround verisi mock AODB'den gelir; **havadaki
