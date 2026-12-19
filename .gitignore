@@ -1,0 +1,17 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+
+# Python / ML
+ml/.venv/
+ml/data/
+ml/artifacts/
+ml/.pytest_cache/
+ml/.ruff_cache/
+ml/**/__pycache__/
+__pycache__/
+*.pyc
